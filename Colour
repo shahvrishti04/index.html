@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coloring Game for Mom</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>🎨 Coloring Game for Mom</h1>
+
+    <div class="palette">
+        <button class="color" style="background-color: red;" data-color="red"></button>
+        <button class="color" style="background-color: blue;" data-color="blue"></button>
+        <button class="color" style="background-color: green;" data-color="green"></button>
+        <button class="color" style="background-color: yellow;" data-color="yellow"></button>
+        <button class="color" style="background-color: pink;" data-color="pink"></button>
+        <button class="color" style="background-color: purple;" data-color="purple"></button>
+        <button class="color" style="background-color: orange;" data-color="orange"></button>
+    </div>
+
+    <div class="canvas">
+        <img src="images/cat.png" class="cell" data-colored="false">
+        <img src="images/flower.png" class="cell" data-colored="false">
+        <img src="images/apple.png" class="cell" data-colored="false">
+        <img src="images/dog.png" class="cell" data-colored="false">
+        <img src="images/cupcake.png" class="cell" data-colored="false">
+    </div>
+
+    <button id="clear">Clear Canvas</button>
+
+    <div id="quote" class="hidden">🌸 Great job! You colored everything beautifully! 🌸</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
